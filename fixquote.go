@@ -5,7 +5,7 @@ import (
 	"strings"
 )
 
-func Quotes(text string) string {
+func FixQuotes(text string) string {
 	p1 := regexp.MustCompile(`\s+'`)
 	p2 := regexp.MustCompile(`\s'`)
 

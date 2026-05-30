@@ -14,7 +14,7 @@ func Tolower(s string) string {
 func Title(s string) string {
 	return strings.ToUpper(string(s[0])) + (s[1:])
 }
-func Casing(text string) string {
+func ApplyCasing(text string) string {
 	words := strings.Fields(text)
 	var result []string
 	for i := 0; i < len(words); i++ {

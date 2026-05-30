@@ -4,7 +4,7 @@ import (
 	"strings"
 )
 
-func AToAn(text string) string {
+func AdjustArticle(text string) string {
 	words := strings.Fields(text)
 	vowels := "aeiouhAEIOUH"
 	for i := 0; i < len(words)-1; i++ {

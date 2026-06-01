@@ -4,7 +4,7 @@ import (
 	"regexp"
 )
 
-func Quotes(text string) string {
+func FixQuotes(text string) string {
 	re := regexp.MustCompile(`'\s*(.*?)\s*'`)
 	text = re.ReplaceAllString(text, `'$1'`)
 

@@ -2,17 +2,15 @@ package main
 
 import (
 	"regexp"
-	"strings"
 )
 
-func FixQuotes(text string) string {
-	p1 := regexp.MustCompile(`\s+'`)
-	p2 := regexp.MustCompile(`\s'`)
+func Quotes(text string) string {
+	re := regexp.MustCompile(`'\s*(.*?)\s*'`)
+	text = re.ReplaceAllString(text, `'$1'`)
 
-	text = p1.ReplaceAllString(text, "'")
-	text = p2.ReplaceAllString(text, "'")
+	p1 := regexp.MustCompile(`"\s*(.*?)\s*"`)
 
-	text = strings.ReplaceAll(text, ":", ": ")
+	text = p1.ReplaceAllString(text, `"$1"`)
 
 	return text
 }
